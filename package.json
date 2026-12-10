@@ -5,7 +5,7 @@
   "type": "module",
   "description": "THE LOST & FOUND DETECTIVE - Multi-Agent AI Campus Investigation Platform",
   "engines": {
-    "node": "24.x"
+    "node": ">=22.0.0"
   },
   "workspaces": [
     "backend",
