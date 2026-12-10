@@ -17,6 +17,7 @@ import adminRoutes from './routes/admin.js';
 import demoRoutes from './routes/demo.js';
 
 const app = express();
+app.set('trust proxy', 1);
 
 // Initialize DB schema & realistic campus demo dataset
 seedDatabaseIfEmpty();
