@@ -1,0 +1,15 @@
+{
+  "name": "lost-and-found-detective",
+  "version": "1.0.0",
+  "private": true,
+  "description": "THE LOST & FOUND DETECTIVE - Multi-Agent AI Campus Investigation Platform",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c blue,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

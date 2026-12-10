@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="440" height="440">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#060A17"/>
+    </linearGradient>
+  </defs>
+  <rect width="220" height="220" rx="16" fill="url(#g)"/>
+  <rect x="8" y="8" width="204" height="204" rx="12" fill="none" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1.5"/>
+  <rect x="76" y="54" width="68" height="106" rx="10" fill="#1E293B" stroke="#22D3EE" stroke-width="3"/>
+      <rect x="86" y="66" width="48" height="24" rx="4" fill="#0F172A" stroke="#64748B" stroke-width="2"/>
+      <g fill="#475569"><rect x="86" y="100" width="12" height="10" rx="2"/><rect x="104" y="100" width="12" height="10" rx="2"/><rect x="122" y="100" width="12" height="10" rx="2"/>
+      <rect x="86" y="116" width="12" height="10" rx="2"/><rect x="104" y="116" width="12" height="10" rx="2"/><rect x="122" y="116" width="12" height="10" rx="2"/>
+      <rect x="86" y="132" width="12" height="10" rx="2"/><rect x="104" y="132" width="12" height="10" rx="2"/><rect x="122" y="132" width="12" height="10" rx="2"/></g>
+  <text x="110" y="182" text-anchor="middle" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Casio fx-991EX</text>
+  <text x="110" y="198" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="9.5">ClassWiz Scientific Calculator</text>
+  <rect x="14" y="14" width="66" height="16" rx="4" fill="#22D3EE" fill-opacity="0.15"/>
+  <text x="47" y="25" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="8" font-weight="600">SAMPLE ASSET</text>
+</svg>
