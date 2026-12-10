@@ -21,10 +21,19 @@ const app = express();
 // Initialize DB schema & realistic campus demo dataset
 seedDatabaseIfEmpty();
 
-app.use(cors({ origin: env.corsOrigin, credentials: true }));
+app.use(cors({ origin: env.corsOrigin === '*' ? true : env.corsOrigin, credentials: true }));
 app.use(express.json({ limit: '4mb' }));
 app.use('/api', apiLimiter);
 app.use('/uploads', express.static(UPLOADS_DIR));
+
+app.get('/', (_req, res) => {
+  res.json({
+    status: 'ok',
+    service: 'The Lost & Found Detective API',
+    health: '/api/health',
+    aiMode: getActiveAIMode(),
+  });
+});
 
 app.get('/api/health', (_req, res) => {
   res.json({
@@ -51,6 +60,10 @@ app.use((err: any, _req: express.Request, res: express.Response, _next: express.
   res.status(status).json({ error: err.message || 'Internal server error' });
 });
 
-app.listen(env.port, () => {
-  console.log(`[Detective API] Running on http://localhost:${env.port} (AI Mode: ${getActiveAIMode()})`);
-});
+if (!process.env.VERCEL) {
+  app.listen(env.port, () => {
+    console.log(`[Detective API] Running on http://localhost:${env.port} (AI Mode: ${getActiveAIMode()})`);
+  });
+}
+
+export default app;
